@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEXEDUCATION</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="img/cinta-logoavif.avif" rel="icon">
+    <style>
+        body{background-color: burlywood;}
+        p {
+            color: rgb(9, 70, 122);
+            font: size 14px;
+            
+        
+        
+        }
+        img{
+            position: relative;
+            width: 800px;
+            height: 500px;
+
+        }
+        .button-primary{
+            background-color: azure;
+            display:inline-block ;
+            transition: backround-color 0.3s, transform 0, 3;
+
+        }
+        .button-primary:hover{
+            background-color: rgb(0, 65, 65);
+
+        }
+        
+        .button-secundary{
+            background-color: aqua;
+        }
+        .button-secundary:hover{
+            background-color: aqua;
+
+        }
+        .button-danger{
+            background-color: brown;
+
+        }
+        .button-danger:hove
+        r{
+            background-color: brown;
+        }
+        .button-warning{
+            background-color: rgb(21, 255, 0);
+        }
+        .button-warning:hover{
+            background-color:rgb(21, 255, 0) ;
+
+        }
+        .hover-image{
+            width:200px;
+            height: 200px;
+            overflow: hidden;
+            position: relative;
+            margin: 50px auto;
+
+        }
+        .hover-image img{
+            width: 100%;
+            height: 100%;
+            transition: transform o,6s, filter 0,6s;
+        }
+        .hover-image:hover img{
+            }
+
+        .block{
+            display: block;
+            width: 100px;
+            background-color: blanchedalmond;
+            margin-botton: 10px;
+
+        }
+        .inline{
+            display: inline;
+            background-color: chartreuse;
+         }
+
+         .inline-block{
+            display: inline-block;
+            width: 100px;
+            height: 100px;
+            background-color: lightcoral;
+            margin: 10px;
+         }
+         .flex.container{
+            display: flex;
+            background-color: aquamarine;
+         }
+         .flex.item{
+            background-color: beige;
+         }
+           
+
+         
+        
+            
+        
+        
+    </style>
+</head>
+
+<!---------------BODY------------------->
+
+<body >
+    <!---------------HEADER------------------->
+
+
+    <header>
+        <a href="#inicio" class="logo">
+                <img src="img/logo.jpg" width="700px" alt="ns">
+        </a>
+        <nav>
+            <a href="#info"> INFORMACION </a>
+            <a href="#test"> TESTIMONIOS </a>
+            <a href="#video"> VIDEO </a>
+            <a href="#galeria"> GALERIA </a>
+            <a href="#enti"> ENTIDADES </a>
+        </nav>
+        <button class="menu-btn" aria-label=""> ☰ </button>
+    </header>
+
+    <!--------------SLIDER-------------->
+
+    <Section class="slider" id="inicio">
+        <div class ="slide activo slide-1">
+            <img src="img/NO S.png" alt="El VIH no distingue de edad" class="slide-bg">
+            <div class="slide-overlay">
+                <div class="slide-contenido">
+                    <h2> Rompe paradrigmas <span> Estigma </span> </h2>
+                    <p> Romper el esquema sobre el VIH es reemplazar los prejuicios por información, respeto e inclusión hacia quienes viven con esta condición. </p>
+                    <a href="#info" class="btn"> Conoce Más </a>
+                </div>
+            </div>
+        </div>
+
+        <div class ="slide activo slide-2">
+            <img src="img/PRRE.png" alt="Prevenciòn es vida" class="slide-bg">
+            <div class="slide-overlay">
+                <div class="slide-contenido">
+                    <h2> Cosas cososamente cososas <span> aca tambien </span> </h2>
+                    <p> Informarse, cuidarse y actuar responsablemente protege nuestra salud y la de quienes nos rodean. </p>
+                    <a href="#entid" class="btn"> Busca ayuda </a>
+                </div>
+            </div>
+        </div>
+
+        <div class ="slide activo slide-3">
+            <img src="img/rompe el estigma.png" alt="Historias que hablan" class="slide-bg">
+            <div class="slide-overlay">
+                <div class="slide-contenido">
+                    <h2> Cosas cososamente cososas <span> aca tambien </span> </h2>
+                    <p> Los testimonios nos muestran experiencias reales que inspiran, educan y ayudan a comprender mejor la realidad de las personas que viven con VIH. </p>
+                    <a href="#testimo" class="btn"> Conoce testimonios </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="slider-flechas">
+            <button class="flecha" onclick="anteriorSlide()"> &#8592; </button> 
+            <button class="flecha" onclick="siguienteSlide()"> &#8592; </button>
+
+        </div>
+        <div clas="slider-puntos">
+            <button class="punto activo" onclink="mostrarSlide(0)">  </button>
+            <button class="punto" onclink="mostrarSlide(1)">  </button>
+            <button class="punto" onclink="mostrarSlide(2)">  </button>
+            <button class="punto" onclink="mostrarSlide(3)">  </button>
+        </div>
+    </Section>
+    <!--------------INFO-------------->
+    <section id="info">
+        <div class="titulo-seccion">
+            <h2>
+                   ¿Que debes saber del vih?
+            </h2>
+            <div class="linea"></div>
+
+            <p> 
+                el VIH es una enferdad sexual se transmite de muchas maneras pero sus concecuencias son fatales si no se trata a tiempo
+            </p>
+            </div>
+            <div class="fotos-grid">
+
+                <div class="foto-card">
+                    <div class="imagen bg-1"> </div>
+                    <img src="img/img1.png" alt="¿Que es el VIH?"class="foto-img">
+                    </div>
+                    
+                    <div class="info">
+                        <h2>¿Que es el VIH?</h2>
+                        <p>Virus de Inmunodeficiencia Humana es un virus que ataca el sistema inmunitario. Destruye los glóbulos blancos células CD4</p>
+                        
+                    </div>
+                </div>
+                <div class="fotos-grid">
+
+                <div class="foto-card">
+                    <div class="imagen bg-2"> </div>
+                    <img src="img/img2.jpg" alt="¿Que es el VIH?"class="foto-img">
+                    </div>
+                    
+                    <div class="info">
+                        <h2>¿Como se contagia el VIH?</h2>
+                        <p>El VIH se transmite a través del contacto directo con ciertos fluidos corporales (sangre, semen, fluidos rectales, secreciones vaginales o leche materna) de una persona con carga viral detectable</p>
+                    </div>
+                </div>
+                <div class="fotos-grid">
+
+                <div class="foto-card">
+                    <div class="imagen bg-3"> </div>
+                    <img src="img/img3.png" alt="¿Que es el VIH?"class="foto-img">
+                    </div>
+                    
+                    <div class="info">
+                        <h2>¿Como prevenir el VIH?</h2>
+                        <p>El VIH se previene principalmente usando condón en cada relación sexual, evitando compartir agujas y mediante medicamentos preventivos.</p>
+                    </div>
+                </div>
+                <div class="fotos-grid">
+
+                <div class="foto-card">
+                    <div class="imagen bg-4"> </div>
+                    <img src="img/img4.png" alt="¿Que es el VIH?"class="foto-img">
+                    </div>
+                    
+                    <div class="info">
+                        <h2>¿que hacer si me contagio de VIH?</h2>
+                        <p>inicia el tratamiento antirretroviral (TAR) lo antes posible. Este medicamento reduce la carga viral a niveles indetectables, lo que evita que el virus se transmita a otros y permite tener una expectativa y calidad de vida</p>
+                    </div>
+                </div>
+                
+                
+        </section>
+        <!----------TESTIMONIOS---------->
+
+        <section id="test">
+            <div class="titulo-seccion"> 
+            <h2>testimonios</h2>
+            <div class="linea"></div>
+            <p>En esta seccion se encontraran los testimonios de personas afectadas al VIH y buscar conciencia.</p>
+            </div>
+            <div class="testimonios-grid">
+                <div class="testimonio">
+                    <div class="comillas"></div>
+                    <p>La vida no es de obstáculos, sino como la enfrentas y como la superas con inteligencia y madurez</p>
+                    <div class="autor">
+                        <div class="avatar">S</div>
+                        <div class="autor-info">
+                            <span>Steven, 23 años</span>
+                            <span>Cundinamarca,Bogota</span>
+                        </div>
+                        
+                    </div>
+                </div>
+             </div>
+              <div class="testimonios-grid">
+                <div class="testimonio">
+                    <div class="comillas"></div>
+                    <p>Cuando me diagnosticaron VIH sentí que mi vida terminaba por culpa del miedo y el estigma</p>
+                    <div class="autor">
+                        <div class="avatar">S</div>
+                        <div class="autor-info">
+                            <span>Jaime,17 años</span>
+                            <span>Atlantico,Barranquilla</span>
+                        </div>
+                        
+                    </div>
+                </div>
+             </div>
+             <div class="testimonios-grid">
+                <div class="testimonio">
+                    <div class="comillas"></div>
+                    <p>El diagnóstico de VIH me aterró, pero hoy tomo una pastilla al día y mi vida es normal. Al ser indetectable, el virus no se transmite (I=I). El VIH no define mi futuro.</p>
+                    <div class="autor">
+                        <div class="avatar">S</div>
+                        <div class="autor-info">
+                            <span>Valey,40 años</span>
+                            <span>Boyaca,Tunja</span>
+                        </div>
+                        
+                    </div>
+                </div>
+             </div>
+             </section>
+             <!---------COMENTARIO----------->
+             <section id="video">
+                <div class="titulo-seccion">
+                    <h2> VIDEO INFORMATIVO</h2>
+                    <div class="linea"></div>
+                    <p> Aprende mas sobre la prevencion del VIH en Colombia</p>
+                    <div class="video-wrapper">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/PNadccDpbOc?si=soY-MLqDlwVRsojF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+                    </div>
+
+                </div>
+             </section>
+             <!-------------GALERIA------------>
+             <section id="galeria">
+                <div class="titulo-seccion">
+                <h2>galeria de imagenes</h2>
+                <div class="linea"></div>
+                <p>imagenes de accidentes y contenido sobre el VIH en Colombia</p>
+                </div>
+                <div class="galeria-grid">
+                    <div class="galeria-item" data-src="img/gal1.png" 
+                    data-alt="campaña de prevencion VIH">
+                    <div class="img-placeholder g1">
+                        <img src="img/gal1.png" alt="">
+                    </div>
+                    <div class="overlay">🔎</div>
+                </div>
+                </div>
+                <div class="galeria-grid">
+                    <div class="galeria-item" data-src="img/gal2.png" 
+                    data-alt="campaña de prevencion VIH">
+                    <div class="img-placeholder g2">
+                        <img src="img/gal2.jpg" alt="">
+                    </div>
+                    <div class="overlay">🔎</div>
+                </div>
+                </div>
+                <div class="galeria-grid">
+                    <div class="galeria-item" data-src="img/gal3.png" 
+                    data-alt="campaña de prevencion VIH">
+                    <div class="img-placeholder g3">
+                        <img src="img/gal3.png" alt="">
+                    </div>
+                    <div class="overlay">🔎</div>
+                </div>
+                </div>
+               <div class="galeria-grid">
+                    <div class="galeria-item" data-src="img/gal4.png" 
+                    data-alt="campaña de prevencion VIH">
+                    <div class="img-placeholder g4">
+                        <img src="img/gal4.png" alt="">
+                    </div>
+                    <div class="overlay">🔎</div>
+                </div>
+                </div>
+                <div class="galeria-grid">
+                    <div class="galeria-item" data-src="img/gal5.png" 
+                    data-alt="campaña de prevencion VIH">
+                    <div class="img-placeholder g5">
+                        <img src="img/gal5.png" alt="">
+                    </div>
+                    <div class="overlay">🔎</div>
+                </div>
+                </div>
+                <div class="galeria-grid">
+                    <div class="galeria-item" data-src="img/gal6.png" 
+                    data-alt="campaña de prevencion VIH">
+                    <div class="img-placeholder g6">
+                        <img src="img/gal6.png" alt="">
+                    </div>
+                    <div class="overlay">🔎</div>
+                </div>
+                </div>
+             </section>
+             <!-------- LIGHTBOX---------->
+             <div class="lightbox" id="lightbox">
+                <button class="lightbox-cerrar" onclick="cerrarlightbox()">✚</button>
+                <div class="lightbox-contenido">
+                    <img class="lightbox-img-real" id="lightbox-img-real" src="" alt="" />
+                </div>
+             </div>
+             <!----------ENTIDADES----------->
+             <section id="enti">
+                <div class="titulo-seccion">
+                    <h2>ENTIDADES</h2>
+                    <div class="linea"></div>
+                    <p>Entidades de prevencion de Colombia</p>
+                </div>
+                <div class="Entidades-grid">
+                    <a href="https://ahfcolombia.org.co/">
+                        <div class="icono">🔬</div>
+                        <h3>FUNDACION AHF</h3>
+                        <p>Fundacion prueba y prevenciondel VIH AHF-Colombia</p>
+                    </a>
+                </div>
+                <div class="Entidades-grid">
+                    <a href="https://cls.org.co/">
+                        <div class="icono">🔬</div>
+                        <h3>FUNDACION CLS</h3>
+                        <p>Fundacion prueba y prevenciondel VIH CLS-Colombia</p>
+                    </a>
+                    <div class="Entidades-grid">
+                    <a href="https://profamilia.org.co/servicios/its/informate-vih/">
+                        <div class="icono">🔬</div>
+                        <h3>FUNDACION PROFAMILIA</h3>
+                        <p>Fundacion prueba y prevenciondel VIH PROFAMILIA-Colombia</p>
+                    </a>
+                    <div class="Entidades-grid">
+                    <a href="https://siessalud.com/vih-sida/">
+                        <div class="icono">🔬</div>
+                        <h3>FUNDACION SIESSALUD</h3>
+                        <p>Fundacion prueba y prevenciondel VIH SIESSALUD-Colombia</p>
+                    </a>
+                    <div class="Entidades-grid">
+                    <a href="https://fundacioneudes.co/">
+                        <div class="icono">🔬</div>
+                        <h3>FUNDACION EUDES</h3>
+                        <p>Fundacion prueba y prevenciondel VIH EUDES-Colombia</p>
+                    </a>
+                     <div class="Entidades-grid">
+                    <a href="https://www.cafam.com.co/salud/portafolio-servicios-cafam/servicios-diferenciales/programa-atencion-pacientes-vih-sida">
+                        <div class="icono">🔬</div>
+                        <h3>FUNDACION CAFAM</h3>
+                        <p>Fundacion prueba y prevenciondel VIH CAFAM-Colombia</p>
+                    </a>
+                    <iframe width="756" height="425" src="https://www.youtube.com/embed/Wo7qhT7lBXw" title="Like a Stone" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+             </section>
+             <!-------EJEMPLO DE BOTONES ---------->
+             <section id="ejemplo-botones">
+                <h2>Ejemplo</h2>
+                <button class="boton-ejemplo">haz clic</button>
+                <button class="boton-ejemplo boton secundario">otro boton</button>
+
+             </section>
+
+             <h2>botones estilizados</h2>
+             <button class="button button-primary">primario</button>
+             <button class="button button-seconday">secundario</button>
+             <button class="button button-danger">peligro</button>
+             <button class="button button-warning">precaucion</button>
+
+             
+        </body>
+     </html>

@@ -1,0 +1,39 @@
+/*--------BOTON DE EJEMPLO-------*/
+.boton-ejemplo{
+    background-color: blue;
+    color: aliceblue;
+    border: 2px; ;
+    padding: 15px 32px;
+    text-align: center;
+    font-size: 16px;
+    font-weight:bold;
+    border-right-color:8px ;
+    cursor: pointer;
+    transition: all 0.3 ease;
+
+}
+.galeria-grid{
+  display: flex;
+  justify-content: center; /* Centra las imágenes (usa space-between para separarlas) */
+  align-items: center;    /* Alinea verticalmente al centro */
+  gap: 15px;              /* Espacio automático entre las imágenes */
+}
+.fotos-grid{
+    display: flex;
+    justify-content:flex-start;
+    gap:15px;
+    
+    
+}
+.foto-card{
+    display: flex;
+    justify-content:flex-start;
+    
+    gap:15px;
+    margin-bottom:40px ;
+
+}
+.foto-card img{
+    height:auto;
+    width:100px;
+}
